@@ -1,0 +1,1 @@
+2025/08/02 13:55:40 [error] 17152#0: *302 recv() failed (104: Connection reset by peer) while reading response header from upstream, client: ::1, server: , request: "GET / HTTP/1.1", upstream: "fastcgi://unix:/home/zion/.config/Local/run/OCKiu1yMs/php/php-fpm.socket:", host: "localhost:10013"
